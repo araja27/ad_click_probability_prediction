@@ -127,6 +127,8 @@ datasets by the course instructor.
 The final model achieved a 9.2% reduction in weighted test log loss
 relative to the marginal probability benchmark of 0.4538.
 
+![Model Performance Comparison](model_comparison.png)
+
 ## Limitations and Potential Improvements
 
 - Training sample size was constrained by computational resources.
